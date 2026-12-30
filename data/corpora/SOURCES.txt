@@ -1,0 +1,27 @@
+Corpora used for the 2026-12-30 perplexity / KL measurements
+==============================================================
+
+1. wiki.test.raw  (1,290,590 bytes)
+   Source : WikiText-2 (raw test split), from wikitext-2-raw / WikiText-2 by
+            Salesforce Research (CC BY-SA 3.0), as distributed in the
+            llama.cpp perplexity evaluation instructions.
+   Usage  : llama-perplexity -f wiki.test.raw -c 512 --chunks 100
+            (25,500 scored positions per run, 100 chunks of 512 tokens).
+   Logs   : results/kld_logs/*_en.log
+
+2. zh_corpus.txt  (4,487,742 bytes, UTF-8, Simplified Chinese)
+   Source : concatenation of two Project Gutenberg traditional-Chinese texts:
+            zh_src/book1.txt  = Dream of the Red Chamber (Hong Lou Meng)
+            zh_src/book2.txt  = Romance of the Three Kingdoms (San Guo Yanyi)
+            Gutenberg header/footer stripped, converted traditional -> simplified
+            with OpenCC (t2s). Regenerate with:
+              npm i opencc-js
+              node scripts/make_zh_corpus.js
+   Usage  : llama-perplexity -f zh_corpus.txt -c 512 --chunks 100
+            (25,500 scored positions per run; base PPL = 1052.6, 0.81 token/char).
+   Logs   : results/kld_logs/*_zh.log
+
+Base logits were saved once per corpus with --save-all-logits (7.75 GB each,
+not kept in the repository); every other model was scored with
+--kl-divergence --kl-divergence-base. See TECH_REPORT_CN.md / TECH_REPORT_EN.md §7
+for the full protocol.

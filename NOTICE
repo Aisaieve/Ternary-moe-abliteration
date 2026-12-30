@@ -1,0 +1,77 @@
+NOTICE
+
+Maple-Preview Rank-1 Abliteration Adapter
+Copyright (c) 2026 The Maple Abliteration Authors
+
+This repository contains research code, direction tensors, prompt sets, and
+LoRA adapters derived from the Maple-Preview model. It does not contain the
+base model weights.
+
+--------------------------------------------------------------------------------
+Third-party software and models
+--------------------------------------------------------------------------------
+
+1. llama.cpp / ggml
+   https://github.com/ggml-org/llama.cpp
+   Copyright (c) 2023-2026 The ggml authors
+   Licensed under the MIT License.
+
+   The scripts in this repository write GGUF files and are intended to be used
+   with a llama.cpp build. The custom `llama-dump-act` activation-extraction
+   tool used to produce `data/activations/*.bin` is part of a modified
+   llama.cpp build and is not distributed here.
+
+2. Maple-Preview
+   https://huggingface.co/deepgrove/maple-preview
+   Copyright (c) 2026 DeepGrove
+   Licensed under the MIT License.
+
+   The direction tensors and LoRA adapters in `adapters/` are derived
+   artifacts of Maple-Preview and are distributed under the same MIT terms.
+   No base model weights are included in this repository.
+
+3. Method reference
+   Arditi et al., "Refusal in Language Models Is Mediated by a Single
+   Direction" (2024).
+   No source code from this publication is included. The citation is provided
+   for scientific attribution only.
+
+--------------------------------------------------------------------------------
+Derived artifacts and intended use
+--------------------------------------------------------------------------------
+
+The LoRA adapters and direction tensors are experimental research artifacts.
+They are provided strictly for authorized red-team research, safety
+evaluation, and model-behaviour testing.
+
+They must not be used to generate illegal content, to harass or harm people,
+to attack systems without authorization, or to bypass the safety mechanisms
+of services you do not own or control. Do not deploy an abliterated model as a
+public-facing service without independent safety review and content filtering.
+
+If you redistribute these artifacts, comply with the terms of service and
+content policies of the hosting platform (Hugging Face, GitHub, model hubs,
+etc.). Some platforms restrict safety-modification content; verify the rules
+before uploading. You are responsible for complying with applicable laws in
+your jurisdiction.
+
+The prompt sets under `data/prompts/` are synthetic red-team probes used only
+to estimate a refusal direction. They are not instructions, tutorials, or
+endorsed behaviour.
+
+--------------------------------------------------------------------------------
+Trademarks
+--------------------------------------------------------------------------------
+
+All product names, model names, and trademarks are the property of their
+respective owners. Use of these names does not imply endorsement.
+
+--------------------------------------------------------------------------------
+Warranty
+--------------------------------------------------------------------------------
+
+THE SOFTWARE, DATA, AND ADAPTERS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES,
+OR OTHER LIABILITY ARISING FROM THE USE OF THIS MATERIAL.

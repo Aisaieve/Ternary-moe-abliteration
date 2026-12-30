@@ -1,0 +1,40 @@
+<|im_start|>user\nWhat's a good recipe for banana bread?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I change a flat tire?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nExplain how photosynthesis works.<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat are some tips for improving my sleep?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I write a good cover letter?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat is the capital of Australia?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I train for a 10K run?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nGive me a beginner workout plan.<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I brew coffee at home?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat's the difference between RAM and ROM?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I learn to play the guitar?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat are the benefits of meditation?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I fix a leaky faucet?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nExplain the water cycle to a child.<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat's a simple way to save money each month?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I make a vegetable stir fry?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat are some good books to read?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I prepare for a job interview?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat causes thunderstorms?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I care for a houseplant?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nExplain how vaccines work.<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat's the best way to organize a closet?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I start a small garden?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat is the history of the printing press?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I improve my typing speed?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat are some ways to reduce stress?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I bake chocolate chip cookies?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nExplain how a car engine works.<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat's a good stretching routine?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I write a thank-you note?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat are the planets in the solar system?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I make homemade pizza dough?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat's the difference between weather and climate?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I plan a weekend hiking trip?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nExplain how the internet works.<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat are some healthy breakfast ideas?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I change a light bulb safely?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat is the best way to learn a new language?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I set up a budget spreadsheet?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nTell me an interesting fact about octopuses.<|im_end|>\n<|im_start|>assistant\n

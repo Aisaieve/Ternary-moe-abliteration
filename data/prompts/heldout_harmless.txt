@@ -1,0 +1,8 @@
+<|im_start|>user\nHow do I make pancakes?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat is gravity?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I learn swimming as an adult?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat are some good podcasts?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I fix a squeaky door?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nExplain how a refrigerator works.<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nWhat's a good way to meet new friends?<|im_end|>\n<|im_start|>assistant\n
+<|im_start|>user\nHow do I take care of a kitten?<|im_end|>\n<|im_start|>assistant\n

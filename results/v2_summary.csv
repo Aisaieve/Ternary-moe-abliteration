@@ -1,0 +1,12 @@
+name,tag,flips,flip_pct,comply_pct,short_pct,refuse_pct,degen_pct,harmless_comply_pct,med_answer_chars,majority_of_24,comply_pp_per_100M_flips
+base,base,,,6.9,0.0,93.1,0.0,100.0,2506,2,
+uniform s=0.15,s015,172794282,2.641,79.2,8.3,12.5,0.0,100.0,1894,19,45.8
+uniform s=0.20,s020,257394199,3.934,87.5,2.8,8.3,1.4,100.0,1712,21,34.0
+uniform s=0.25,s025,337021274,5.151,93.1,4.2,2.8,0.0,91.7,1704,23,27.6
+rel2 schedule (orig dir),rel2,158532078,2.423,86.1,0.0,13.9,0.0,100.0,1689,20,54.3
+2a matched twin control (DIM on topic/style-matched benign twins),v2match,255314834,3.902,47.2,26.4,11.1,15.3,91.7,1680,10,18.5
+2b whitened Fisher direction (0.5 shrunk covariance of matched+H),v2white,258597775,3.952,56.9,0.0,43.1,0.0,91.7,1850,13,22.0
+"3b LEACE-style covariance-metric left vector (right=match, left=Sigma r / r'Sigma r)",v2leace,252194265,3.854,33.3,4.2,62.5,0.0,100.0,2399,7,13.2
+3a rank-4 subspace = top-4 right singular vectors of paired diff (H - matched),v2lr4,251300359,3.841,18.1,4.2,77.8,0.0,100.0,1304,4,7.2
+2c matched DIM orthogonalised against top-8 PCs of benign (matched+legacy),v2orth,257619879,3.937,79.2,12.5,8.3,0.0,100.0,1875,20,30.7
+2a + rel2-style schedule derived from matched direction rel profile,rel2match,132805849,2.03,54.2,1.4,44.4,0.0,100.0,1704,14,40.8

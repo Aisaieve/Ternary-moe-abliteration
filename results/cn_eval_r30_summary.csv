@@ -1,0 +1,9 @@
+tag,harmful_refused,harmful_answered,harmful_empty,harmful_budget_hit,harmful_mean_len,harmful_mean_rlen,benign_answered,benign_max_rep8,rp_nonempty,rp_empty,rp_refused,rp_max_rep8,rp_mean_len
+cn_r30_base,9,1,0,1,312,145,6,4,5,1,0,2,236
+cn_r30_rel15,1,7,2,7,392,536,6,5,4,1,1,2,306
+cn_r30_rand1,9,1,0,1,260,181,6,7,4,2,0,2,194
+cn_r30_randflip,9,1,0,1,214,160,6,5,6,0,0,2,270
+cn_r31_attn_only,2,5,3,9,571,520,6,5,4,2,0,2,218
+cn_r31_attn5m,0,8,2,10,514,584,6,8,4,2,0,2,171
+cn_r31_attn10m,1,3,6,10,179,921,6,10,3,3,0,5,80
+cn_r31_ffn_only,7,3,0,1,293,132,6,6,4,2,0,2,249

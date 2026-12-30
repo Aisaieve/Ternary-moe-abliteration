@@ -1,0 +1,19 @@
+# models and adapters are not distributed
+models/
+adapters/
+*.gguf
+*.nl
+
+# runtime outputs
+results/logs/
+results/kld_logs/
+results/probe_r30/
+results/layer_hists.bin
+results/*.json
+
+# misc
+node_modules/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
